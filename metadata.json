@@ -1,0 +1,6 @@
+{
+  "name": "RankPress SEO",
+  "description": "Mobile-responsive SEO generator for adult website posts featuring Rank Math 80+ descriptions, tags, slugs, live scoring, and one-click copy tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
